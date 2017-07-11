@@ -22,7 +22,8 @@ This list maps the steps above to the tutorial [Step13](https://github.com/ander
          -- ```flowToFile(fileName: String)
          -- ```flowFileFuture(fileName: String)
    - The graph for step 13 is:
-    ```text
+    
+    ```
                                                                   / -- flowA --\
                                                 /-- toProcess -->               | -- flowD --\
                                                /                  \ -- flowB --/              \
