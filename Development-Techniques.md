@@ -9,18 +9,20 @@ This is a _suggestion_ on how to go about designing and implementing a project u
 ## Tutorial examples
 This list maps the steps above to the tutorial [Step13](https://github.com/andersondk7/streamsTutorial#step-13-dynamic-branch).
 1 _**Graphs**_, _**Flows**_, and _**Elements**_.  
+
    - The elements in the tutorial are:
-      -- ```adc.tutorial.akka.streams.model.Comment```
-      -- ```adc.tutorial.akka.streams.FlowStatus```
-   - The flows are defined in ```adc.tutorial.akka.streams.Flows```.  There are specific flows:
-         -- ```commentReportFlow```
-         -- ```statusReportFlow```
-         -- ```mergeCompleteFlow```
-       and generic flows that take a function or a file name:
-         -- ```flowWith(f: Comment => FlowStatus)
-         -- ```flowWithFuture(f: Comment => Future[FlowStatus])
-         -- ```flowToFile(fileName: String)
-         -- ```flowFileFuture(fileName: String)
+      -  ```adc.tutorial.akka.streams.model.Comment```
+      -  ```adc.tutorial.akka.streams.FlowStatus```
+   - The flows are defined in ```adc.tutorial.akka.streams.Flows```.  
+   - There are specific flows
+      -  ```commentReportFlow```
+      -  ```statusReportFlow```
+      -  ```mergeCompleteFlow```
+    - and generic flows that take a function or a file name
+       - ```flowWith(f: Comment => FlowStatus)```
+       - ```flowWithFuture(f: Comment => Future[FlowStatus])```
+       - ```flowToFile(fileName: String)```
+       - ```flowFileFuture(fileName: String)```
    - The graph for step 13 is:
     
     ```
